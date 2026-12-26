@@ -1,0 +1,11 @@
+{
+  "name": "operit-claude-code-character",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "python bundle.py --version-module && tsc -p tsconfig.json",
+    "bundle": "npm run build && python bundle.py"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}

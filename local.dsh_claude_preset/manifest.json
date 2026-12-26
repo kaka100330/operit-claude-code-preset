@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "local.dsh_claude_preset",
+  "api_version": "2.0.1",
+  "version": "1.0.2",
+  "display_name": { "zh": "Claude Code 角色卡扩展", "en": "Claude Code for Characters" },
+  "description": {
+    "zh": "启用时自动创建缺失的 Claude Code 角色卡，仅本角色使用增强的工具说明和官方计划模式引导。跨版本更新会覆盖本卡的角色设定、头像和描述。",
+    "en": "Creates the Claude Code character if missing on activation, with scoped tool guidance and native Plan Mode enhancements. Version changes replace the character prompt, avatar and description."
+  },
+  "installation_scope": "space",
+  "enabled_by_default": false,
+  "requires": [{ "id": "com.operit.character_cards", "min_version": "0.2.15" }],
+  "main": "dist/main.js",
+  "subpackages": [],
+  "logo": "preset_logo",
+  "resources": [
+    { "key": "preset_logo", "path": "resources/logo.svg", "mime": "image/svg+xml" },
+    { "key": "claude_avatar", "path": "resources/claude-avatar.png", "mime": "image/png" }
+  ]
+}
